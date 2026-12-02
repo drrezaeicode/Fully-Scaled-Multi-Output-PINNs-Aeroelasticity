@@ -4,6 +4,8 @@ Python implementation of **Fully Scaled Multi-Output Physics-Informed Neural Net
 
 > **Paper:** *Fully Scaled Multi-Output PINNs for Nonlinear Aeroelastic Systems with Limited Observations*
 > Mohsen Rezaei, Hamed Haddad Khodaparast, Mohammadreza Amoozgar, Kourosh Heidari Shirazi, Touraj Farsadi
+>
+> [*Aerospace*](https://www.mdpi.com/journal/aerospace) 2026, 13(12), 1124 · MDPI · DOI: [10.3390/aerospace13121124](https://doi.org/10.3390/aerospace13121124)
 
 ---
 
@@ -151,19 +153,22 @@ If you use this code, or any part of it, in your research, please cite:
 
 **Text**
 
-> Rezaei, M.; Haddad Khodaparast, H.; Amoozgar, M.; Heidari Shirazi, K.; Farsadi, T. Fully Scaled Multi-Output PINNs for Nonlinear Aeroelastic Systems with Limited Observations. *[Journal Name]* **2026**, *[Volume]*, *[Article number]*. [DOI]
+> Rezaei, M.; Haddad Khodaparast, H.; Amoozgar, M.; Heidari Shirazi, K.; Farsadi, T. Fully Scaled Multi-Output PINNs for Nonlinear Aeroelastic Systems with Limited Observations. *Aerospace* **2026**, *13*(12), 1124. https://doi.org/10.3390/aerospace13121124
 
 **BibTeX**
 
 ```bibtex
 @article{Rezaei2026FullyScaledPINN,
-  title   = {Fully Scaled Multi-Output PINNs for Nonlinear Aeroelastic Systems with Limited Observations},
-  author  = {Rezaei, Mohsen and Haddad Khodaparast, Hamed and Amoozgar, Mohammadreza and Heidari Shirazi, Kourosh and Farsadi, Touraj},
-  journal = {[Journal Name]},
-  year    = {2026},
-  volume  = {[Volume]},
-  pages   = {[Article number]},
-  doi     = {[DOI]}
+  title     = {Fully Scaled Multi-Output PINNs for Nonlinear Aeroelastic Systems with Limited Observations},
+  author    = {Rezaei, Mohsen and Haddad Khodaparast, Hamed and Amoozgar, Mohammadreza and Heidari Shirazi, Kourosh and Farsadi, Touraj},
+  journal   = {Aerospace},
+  publisher = {MDPI},
+  year      = {2026},
+  volume    = {13},
+  number    = {12},
+  pages     = {1124},
+  doi       = {10.3390/aerospace13121124},
+  url       = {https://doi.org/10.3390/aerospace13121124}
 }
 ```
 
