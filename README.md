@@ -173,7 +173,19 @@ If you use this code, or any part of it, in your research, please cite:
 ```
 
 ---
+---
 
+## Software DOI and Archive
+
+The source code and data associated with this research are archived on Zenodo.
+
+**Version:** 1.0.0
+
+**Zenodo DOI:** [10.5281/zenodo.25045144](https://doi.org/10.5281/zenodo.25045144)
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25045144.svg)](https://doi.org/10.5281/zenodo.25045144)
+
+For reproducibility and proper citation, please refer to the archived version of the software.
 ## Acknowledgements
 
 This study was supported by the Scientific and Technological Research Council of Türkiye (TÜBİTAK) under Project No. 125M679.
